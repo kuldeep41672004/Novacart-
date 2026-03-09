@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>NovaCart — Login</title>
+  <meta name="description" content="Login to NovaCart demo storefront" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container">
+      <div class="nav-wrapper">
+        <div class="logo">
+          <h1>NovaCart</h1>
+        </div>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="cart.html" class="cart-link">Cart <span class="cart-count">0</span></a></li>
+          <li><a href="login.html" class="active">Login</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container">
+    <h2>Login</h2>
+    <form id="loginForm">
+      <div class="field">
+        <label for="username">Username</label>
+        <input type="text" id="username" name="username" required />
+      </div>
+      <div class="field">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" required />
+      </div>
+      <button type="submit" class="btn">Sign in</button>
+    </form>
+  </div>
+
+  <script>
+    // basic form handler — purely client-side demo
+    document.getElementById('loginForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      const user = document.getElementById('username').value.trim();
+      if(!user){
+        alert('Please enter a username');
+        return;
+      }
+      alert('Logged in as ' + user + ' (demo)');
+      // in a real app you'd send credentials to server here
+      window.location.href = 'index.html';
+    });
+
+    // theme persistence for page
+    if(localStorage.getItem('nc_theme')==='dark') document.documentElement.setAttribute('data-theme','dark');
+  </script>
+</body>
+</html>

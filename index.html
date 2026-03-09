@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>NovaCart — Modern Responsive Website</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body data-theme="light">
+<div id="loader" class="loader"><div class="spinner"></div></div>
+
+<nav class="navbar">
+  <div class="container">
+    <a href="#home" class="logo">NovaCart</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#features">Services</a></li>
+      <li><a href="#products">Products</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="login.html">Login</a></li>
+    </ul>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">🌓</button>
+    <button class="cart-btn" id="cartBtn" aria-label="Open cart">Cart (<span id="cartCount">0</span>)</button>
+  </div>
+</nav>
+
+<header id="home" class="hero">
+  <div class="container hero-content">
+    <h1>Shop the Future Today</h1>
+    <p>Your one‑stop destination for tech, fashion, and lifestyle products.</p>
+    <div class="hero-buttons">
+      <a href="#products" class="btn">Shop Now</a>
+      <a href="#about" class="btn btn-secondary">Learn More</a>
+    </div>
+  </div>
+</header>
+
+<section id="features" class="features">
+  <div class="container">
+    <h2>Our Services</h2>
+    <div class="counters">
+      <div class="counter-item"><span class="counter" data-target="5000">0</span><p>Happy Customers</p></div>
+      <div class="counter-item"><span class="counter" data-target="120">0</span><p>Products</p></div>
+      <div class="counter-item"><span class="counter" data-target="24">0</span><p>Support Hours</p></div>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card animate">
+        <div class="icon">🚚</div>
+        <h3>Fast Shipping</h3>
+        <p>Receive orders quickly with our express delivery options.</p>
+      </div>
+      <div class="feature-card animate">
+        <div class="icon">💳</div>
+        <h3>Secure Payments</h3>
+        <p>Multiple secure payment methods protected by encryption.</p>
+      </div>
+      <div class="feature-card animate">
+        <div class="icon">🔄</div>
+        <h3>Easy Returns</h3>
+        <p>Hassle‑free returns within 30 days of purchase.</p>
+      </div>
+      <div class="feature-card animate">
+        <div class="icon">📞</div>
+        <h3>24/7 Support</h3>
+        <p>Dedicated customer support anytime you need help.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="products" class="products">
+  <div class="container">
+    <h2>Products</h2>
+    <div class="product-controls">
+      <input type="text" id="searchInput" placeholder="Search products">
+      <select id="categoryFilter">
+        <option value="all">All Categories</option>
+      </select>
+    </div>
+    <div id="productsGrid" class="products-grid"></div>
+  </div>
+</section>
+
+<section id="testimonials" class="testimonials">
+  <div class="container">
+    <h2>What Our Customers Say</h2>
+    <div class="testimonial-slider" id="testimonialSlider">
+      <div class="testimonial active">
+        <p>"Amazing service and products! Highly recommend."</p>
+        <h4>Jane Doe</h4>
+      </div>
+      <div class="testimonial">
+        <p>"The best shopping experience I've had online."</p>
+        <h4>John Smith</h4>
+      </div>
+      <div class="testimonial">
+        <p>"Fast delivery and quality items every time."</p>
+        <h4>Maria Garcia</h4>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="faq">
+  <div class="container">
+    <h2>Frequently Asked Questions</h2>
+    <div class="accordion">
+      <div class="accordion-item">
+        <button class="accordion-header">What is your return policy?</button>
+        <div class="accordion-content">
+          <p>You can return any item within 30 days for a full refund.</p>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-header">Do you ship internationally?</button>
+        <div class="accordion-content">
+          <p>Yes, we ship to most countries worldwide.</p>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-header">How can I track my order?</button>
+        <div class="accordion-content">
+          <p>Once shipped, you will receive a tracking number via email.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="container">
+    <h2>Contact Us</h2>
+    <form id="contactForm" novalidate>
+      <div class="form-group">
+        <label for="cname">Name</label>
+        <input type="text" id="cname" name="name" required>
+      </div>
+      <div class="form-group">
+        <label for="cemail">Email</label>
+        <input type="email" id="cemail" name="email" required>
+      </div>
+      <div class="form-group">
+        <label for="cmessage">Message</label>
+        <textarea id="cmessage" name="message" rows="5" required></textarea>
+      </div>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-content">
+    <div class="footer-section">
+      <h4>NovaCart</h4>
+      <p>Your trusted online store.</p>
+    </div>
+    <div class="footer-section">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#features">Services</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+    </div>
+    <div class="footer-section">
+      <h4>Connect</h4>
+      <div class="social-icons">
+        <a href="#" aria-label="Twitter">🐦</a>
+        <a href="#" aria-label="Instagram">📷</a>
+        <a href="#" aria-label="LinkedIn">🔗</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    &copy; 2026 NovaCart. All rights reserved.
+  </div>
+</footer>
+
+<button id="scrollTop" class="scroll-top">↑</button>
+
+<div id="cartSidebar" class="cart-sidebar">
+  <div class="cart-header">
+    <h3>Your Cart</h3>
+    <button class="close-cart" id="closeCart">&times;</button>
+  </div>
+  <div id="cartItems" class="cart-items"></div>
+  <div class="cart-footer">
+    <div class="cart-total">Total: ₹<span id="cartTotal">0.00</span></div>
+    <button class="btn" id="checkoutBtn">Checkout</button>
+  </div>
+</div>
+
+<div id="productModal" class="modal">
+  <div class="modal-content">
+    <button class="close-modal">&times;</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

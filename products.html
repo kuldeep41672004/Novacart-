@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - NovaCart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <h1>NovaCart</h1>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html" class="active">Products</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="cart.html" class="cart-link">Cart <span class="cart-count">0</span></a></li>
+                    <li><a href="login.html">Login</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Products Page -->
+    <section class="products-page">
+        <div class="container">
+            <h1>Our Products</h1>
+            
+            <!-- Filter Section -->
+            <div class="filter-section">
+                <input type="text" id="searchInput" placeholder="Search products..." class="search-box">
+                <select id="filterPrice" class="filter-select">
+                    <option value="">All Prices</option>
+                    <option value="0-50">$0 - $50</option>
+                    <option value="50-100">$50 - $100</option>
+                    <option value="100-500">$100 - $500</option>
+                </select>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="products-grid">
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/200" alt="Headphones">
+                    <h3>Premium Headphones</h3>
+                    <p class="price">$79.99</p>
+                    <p class="description">High-quality sound with noise cancellation</p>
+                    <button class="btn btn-add-cart" onclick="addToCart('Premium Headphones', 79.99)">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/200" alt="Mouse">
+                    <h3>Wireless Mouse</h3>
+                    <p class="price">$29.99</p>
+                    <p class="description">Ergonomic design with precision tracking</p>
+                    <button class="btn btn-add-cart" onclick="addToCart('Wireless Mouse', 29.99)">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/200" alt="Cable">
+                    <h3>USB-C Cable</h3>
+                    <p class="price">$12.99</p>
+                    <p class="description">Durable and fast charging cable</p>
+                    <button class="btn btn-add-cart" onclick="addToCart('USB-C Cable', 12.99)">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/200" alt="Stand">
+                    <h3>Phone Stand</h3>
+                    <p class="price">$15.99</p>
+                    <p class="description">Adjustable stand for all devices</p>
+                    <button class="btn btn-add-cart" onclick="addToCart('Phone Stand', 15.99)">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/200" alt="Keyboard">
+                    <h3>Mechanical Keyboard</h3>
+                    <p class="price">$99.99</p>
+                    <p class="description">RGB backlit with customizable switches</p>
+                    <button class="btn btn-add-cart" onclick="addToCart('Mechanical Keyboard', 99.99)">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/200" alt="Monitor">
+                    <h3>4K Monitor</h3>
+                    <p class="price">$399.99</p>
+                    <p class="description">Ultra HD display with HDR support</p>
+                    <button class="btn btn-add-cart" onclick="addToCart('4K Monitor', 399.99)">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/200" alt="Webcam">
+                    <h3>HD Webcam</h3>
+                    <p class="price">$44.99</p>
+                    <p class="description">1080p streaming with auto-focus</p>
+                    <button class="btn btn-add-cart" onclick="addToCart('HD Webcam', 44.99)">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/200" alt="Microphone">
+                    <h3>Gaming Microphone</h3>
+                    <p class="price">$59.99</p>
+                    <p class="description">Studio quality with noise cancellation</p>
+                    <button class="btn btn-add-cart" onclick="addToCart('Gaming Microphone', 59.99)">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About Us</h4>
+                    <p>NovaCart is your trusted online shopping destination for quality products.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <p>Email: info@novacart.com</p>
+                    <p>Phone: 1-800-NOVACART</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 NovaCart. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
